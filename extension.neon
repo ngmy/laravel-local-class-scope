@@ -1,0 +1,9 @@
+services:
+    -
+        class: Mpyw\LaravelLocalClassScope\PHPStan\Reflection\ScopedMacroExtension
+        tags:
+            - phpstan.broker.methodsClassReflectionExtension
+    -
+        class: Mpyw\LaravelLocalClassScope\PHPStan\Rules\ScopedMacroRule
+        tags:
+            - phpstan.rules.rule
